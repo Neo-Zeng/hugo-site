@@ -37,7 +37,7 @@ experience:
     # company_logo: titech
     location: Tokyo, Japan
     date_start: '2022-07-01'
-    date_end: ''
+    date_end: '2026-09-22'
     description: I contribute to [Trustworthy Architecture, Cryptography, and Evaluation for IoT systems](https://trace-for-iot.org/) and [Green-niX](https://www.knc.titech.ac.jp/gnx/), with a focus on efficient and secure edge computing.
         
   - title: Research Intern
